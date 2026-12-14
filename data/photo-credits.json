@@ -1,0 +1,128 @@
+[
+  {
+    "id": "antalya",
+    "title": "Kaleiçi Limanı.jpg",
+    "caption": "Гавань Антальи",
+    "author": "Enessubasi33",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalei%C3%A7i_Liman%C4%B1.jpg",
+    "changes": "Изменение размера, конвертация в WebP; отображение с кадрированием CSS.",
+    "widths": {
+      "large": 1080,
+      "-640": 640
+    }
+  },
+  {
+    "id": "sharm-el-sheikh",
+    "title": "Sharm el-Sheikh Banner.jpg",
+    "caption": "Побережье Шарм-эль-Шейха",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sharm_el-Sheikh_Banner.jpg",
+    "changes": "Изменение размера, конвертация в WebP; отображение с кадрированием CSS.",
+    "widths": {
+      "large": 1280,
+      "-640": 640
+    }
+  },
+  {
+    "id": "nafplio",
+    "title": "Panorama of Nafplio and periphery.jpg",
+    "caption": "Нафплион",
+    "author": "NikosLikomitros",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Nafplio_and_periphery.jpg",
+    "changes": "Изменение размера, конвертация в WebP; отображение с кадрированием CSS.",
+    "widths": {
+      "large": 1280,
+      "-640": 640
+    }
+  },
+  {
+    "id": "lisbon",
+    "title": "Lisboa, panorámica.jpg",
+    "caption": "Панорама Лиссабона",
+    "author": "LBM1948",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lisboa,_panor%C3%A1mica.jpg",
+    "changes": "Изменение размера, конвертация в WebP; отображение с кадрированием CSS.",
+    "widths": {
+      "large": 1280,
+      "-640": 640
+    }
+  },
+  {
+    "id": "cappadocia",
+    "title": "Kapadokya balonlar.jpg",
+    "caption": "Воздушные шары в Каппадокии",
+    "author": "Selcuktetik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kapadokya_balonlar.jpg",
+    "changes": "Изменение размера, конвертация в WebP; отображение с кадрированием CSS.",
+    "widths": {
+      "large": 1280,
+      "-640": 640
+    }
+  },
+  {
+    "id": "paris",
+    "title": "Paris Eiffel Tower from Trocadero.jpg",
+    "caption": "Эйфелева башня, Париж",
+    "author": "Caliste l",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_Eiffel_Tower_from_Trocadero.jpg",
+    "changes": "Изменение размера, конвертация в WebP; отображение с кадрированием CSS.",
+    "widths": {
+      "large": 1280,
+      "-640": 640
+    }
+  },
+  {
+    "id": "rome",
+    "title": "Rome colosseum.jpg",
+    "caption": "Колизей в Риме",
+    "author": "Alexander Popkov (engineerontour.com)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rome_colosseum.jpg",
+    "changes": "Изменение размера, конвертация в WebP; отображение с кадрированием CSS.",
+    "widths": {
+      "large": 1280,
+      "-640": 640
+    }
+  },
+  {
+    "id": "dubai",
+    "title": "A view of Dubai's skyline.jpg",
+    "caption": "Панорама Дубая",
+    "author": "Chatax902",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_view_of_Dubai%27s_skyline.jpg",
+    "changes": "Изменение размера, конвертация в WebP; отображение с кадрированием CSS.",
+    "widths": {
+      "large": 1280,
+      "-640": 640
+    }
+  },
+  {
+    "id": "tokyo",
+    "title": "Tokyo-skyline.jpg",
+    "caption": "Панорама Токио",
+    "author": "Zara Seemann",
+    "license": "CC BY-SA 2.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Tokyo-skyline.jpg",
+    "changes": "Изменение размера, конвертация в WebP; отображение с кадрированием CSS.",
+    "widths": {
+      "large": 800,
+      "-640": 640
+    }
+  }
+]

@@ -1,0 +1,1 @@
+{"name":"tourcraft","version":"3.3.0","private":true,"scripts":{"start":"node dev-server.cjs","test":"node --check scripts/app.js && node --check scripts/logic.js && node --check dev-server.cjs && node scripts/test_logic.cjs && node scripts/test_site.cjs"}}

@@ -1,0 +1,18 @@
+TourCraft — учебный проект.
+
+Этот файл фиксирует состав и происхождение материалов, но не предоставляет
+прав на сторонние данные. Права на исходный код и авторские иллюстрации
+проекта принадлежат соответствующим правообладателям. Окончательный выбор
+открытой лицензии на код остаётся за владельцем проекта.
+
+Dataset: Worldwide Travel Cities (Ratings and Climate), furkanima, Kaggle.
+Лицензия оригинала не подтверждена. Набор необходимо использовать в соответствии
+с условиями его автора. Извлечённые поля не распространяются под лицензией кода.
+
+Chart.js 4.4.9: MIT. Leaflet 1.9.4: BSD-2-Clause. Картографические данные:
+© OpenStreetMap contributors, Open Database License (ODbL).
+См. README.md, docs/DATA_PROVENANCE.md, docs/ILLUSTRATIONS.md.
+
+Photographs: individual Wikimedia Commons licenses and authors are listed in
+docs/PHOTO_CREDITS.md and data/photo-credits.json. The individual licenses
+remain applicable to the resized WebP copies.

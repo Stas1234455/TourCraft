@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.csv
+!source/selected-fields.csv
+.env
+.DS_Store
+test-screenshots/
+UPLOAD_TO_GITHUB.bat
