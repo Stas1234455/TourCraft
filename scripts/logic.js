@@ -2,7 +2,7 @@
 (function(root){'use strict';
  const keys=['beaches','culture','nature','cuisine'];
  const normalize=s=>String(s??'').toLocaleLowerCase('ru').replace(/ё/g,'е').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
- function matchScore(ratings,preferences){const values=keys.map(k=>[Number(ratings[k]),Number(preferences[k])]);if(values.some(pair=>pair.some(v=>!Number.isFinite(v)||v<0||v>5)))throw new RangeError('Scores must be from 0 to 5');return Math.round((1-values.reduce((sum,[a,b])=>sum+Math.abs(a-b),0)/20)*100)}
+ function matchScore(ratings,preferences){const numeric=v=>v==null||typeof v==='boolean'||String(v).trim()===''?NaN:Number(v);const values=keys.map(k=>[numeric(ratings?.[k]),numeric(preferences?.[k])]);if(values.some(pair=>pair.some(v=>!Number.isFinite(v)||v<0||v>5)))throw new RangeError('Scores must be from 0 to 5');return Math.round((1-values.reduce((sum,[a,b])=>sum+Math.abs(a-b),0)/20)*100)}
  function tripCost(flight,night,nights,people,activities){return (flight+night*nights)*people+activities}
  function climateMatches(t,c){return Number.isFinite(t)&&(c==='any'||(c==='cool'&&t<15)||(c==='mild'&&t>=15&&t<25)||(c==='warm'&&t>=25))}
  function catalog(data,p={}){const q=normalize(p.q),month=Number(p.month),min=p.min;return data.filter(d=>(!q||[d.city,d.city_en,d.country,d.country_en].some(v=>normalize(v).includes(q)))&&(!p.region||d.region===p.region)&&(!p.budget||d.budget===p.budget)&&(!p.duration||d.durations.includes(p.duration))&&(!p.type||d.ratings[p.type]>=4)&&(!month||min===''||min==null||d.temperature[month-1]>=Number(min))).sort((a,b)=>p.sort==='name'?a.city.localeCompare(b.city,'ru'):b.overall-a.overall||a.city.localeCompare(b.city,'ru'))}
