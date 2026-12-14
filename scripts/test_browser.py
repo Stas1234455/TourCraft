@@ -6,7 +6,7 @@ import argparse, json
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 p=argparse.ArgumentParser();p.add_argument('browser',choices=['chromium','firefox','webkit'],default='chromium',nargs='?');p.add_argument('--online',action='store_true');p.add_argument('--url',default='http://localhost:8080/');args=p.parse_args()
-base=args.url.rstrip('/')+'/';root=Path(__file__).resolve().parent.parent;out=root/'test-screenshots'/args.browser;out.mkdir(parents=True,exist_ok=True)
+base=args.url.rstrip('/')+'/';root=Path(__file__).resolve().parent.parent;out=root/'test-screenshots'/args.browser/('online' if args.online else 'fallback');out.mkdir(parents=True,exist_ok=True)
 n=len(json.loads((root/'data/destinations.json').read_text(encoding='utf-8')))
 with sync_playwright() as pw:
     browser=getattr(pw,args.browser).launch(headless=True)
